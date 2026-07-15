@@ -37,7 +37,7 @@ Eliminated duplicate records
 3. Data Visualization
 The cleaned dataset was connected to Tableau to build an interactive dashboard for exploratory analysis and business intelligence.
 
-🛠️ Tech Stack
-Python
-SQL
+🛠️ Tech Stack:
+Python,
+SQL,
 Tableau
